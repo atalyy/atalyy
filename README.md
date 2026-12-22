@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/steve.gif" width="240" alt="Minecraft Steve dancing">
+  <img src="./neon-slipstream.gif" width="100%" alt="Retro sports car drifting through a neon city at sunset">
 </p>
 
 <h1 align="center">Hey, i'm Atalay.</h1>
